@@ -3,5 +3,5 @@ certifi==2026.10.18
 chardet==3.0.4
 idna==3.15
 requests==2.20.0
-urllib3==1.26.5
+urllib3==2.8.0
 ujson==5.4.0
