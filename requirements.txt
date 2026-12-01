@@ -4,4 +4,4 @@ chardet==3.0.4
 idna==3.15
 requests==2.20.0
 urllib3==1.26.5
-ujson==5.4.0
+ujson==5.13.0
